@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wikipedia Quiz Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+<body>
+
+<h1>Wikipedia Quiz Generator</h1>
+
+<div class="tabs">
+    <button onclick="showTab('generate')">Generate Quiz</button>
+    <button onclick="showTab('history')">Past Quizzes</button>
+</div>
+
+<!-- TAB 1 -->
+<div id="generate" class="tab">
+    <input type="text" id="wikiUrl" placeholder="Enter Wikipedia URL">
+    <button onclick="generateQuiz()">Generate Quiz</button>
+
+    <div id="quizOutput"></div>
+</div>
+
+<!-- TAB 2 -->
+<div id="history" class="tab" style="display:none">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="historyTable"></tbody>
+    </table>
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">×</span>
+        <div id="modalBody"></div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
